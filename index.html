@@ -1,269 +1,304 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ชั้นวางของพลาสติก 4 ชั้น อเนกประสงค์ | โปรโมตสินค้า</title>
-  <meta name="description" content="ชั้นวางของพลาสติก 4 ชั้น อเนกประสงค์ ทรงเหลี่ยม สีดำ น้ำหนักเบา ระบายน้ำ เหมาะใช้ในครัว ห้องน้ำ หรือหอพัก พร้อมลิงก์สั่งซื้อ Shopee" />
-  <meta property="og:title" content="ชั้นวางของพลาสติก 4 ชั้น อเนกประสงค์" />
-  <meta property="og:description" content="ใช้งานได้หลากหลาย แข็งแรง ประกอบง่าย ระบายน้ำดี เหมาะกับบ้านทุกสไตล์" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="" />
-  <meta property="og:image" content="" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;700&display=swap" rel="stylesheet">
-  <style>
-    :root{
-      --bg:#0b0f19; --card:#111827; --muted:#94a3b8; --text:#e5e7eb;
-      --primary:#22c55e; --primary-700:#15803d; --accent:#38bdf8; --warning:#f59e0b;
-    }
-    *{box-sizing:border-box}
-    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:"Noto Sans Thai", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;}
-    a{color:inherit;text-decoration:none}
-    img{max-width:100%;display:block}
-    .container{max-width:1100px;margin:0 auto;padding:24px}
-    header{position:sticky;top:0;backdrop-filter:saturate(180%) blur(10px);background:rgba(11,15,25,.75);border-bottom:1px solid rgba(255,255,255,.06);z-index:50}
-    .nav{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:14px 24px}
-    .brand{display:flex;align-items:center;gap:10px}
-    .logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--primary),#16a34a);display:grid;place-items:center;font-weight:800}
-    .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(34,197,94,.15);border:1px solid rgba(34,197,94,.35);color:#86efac;padding:6px 10px;border-radius:999px;font-size:12px}
-    .cta{display:inline-flex;align-items:center;gap:10px;background:var(--primary);border:0;color:#04210f;font-weight:700;border-radius:12px;padding:12px 16px;cursor:pointer;transition:transform .08s ease, box-shadow .2s}
-    .cta:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(34,197,94,.25)}
-    .cta.secondary{background:transparent;border:1px solid rgba(255,255,255,.15);color:var(--text)}
-    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;padding:28px 24px}
-    .card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-    .p24{padding:24px}
-    .p16{padding:16px}
-    .title{font-size:clamp(22px,2.6vw,34px);font-weight:800;line-height:1.18;margin:0}
-    .subtitle{color:var(--muted);margin-top:6px}
-    .priceWrap{display:flex;align-items:center;gap:14px;margin-top:16px}
-    .price{font-size:clamp(28px,3.5vw,40px);font-weight:900;color:#bbf7d0}
-    .strike{color:var(--muted);text-decoration:line-through}
-    .promo{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-    .chip{background:#0b1220;border:1px solid rgba(255,255,255,.08);padding:8px 10px;border-radius:10px;color:#9dd3ff;font-size:13px}
-    .grid{display:grid;gap:20px}
-    .grid-3{grid-template-columns:repeat(3,1fr)}
-    .grid-2{grid-template-columns:repeat(2,1fr)}
-    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-    .gallery .main{grid-column:1/-1;border-radius:14px;overflow:hidden}
-    .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-    .thumb{border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.1)}
-    .specs table{width:100%;border-collapse:collapse}
-    .specs th,.specs td{padding:12px 10px;border-bottom:1px dashed rgba(255,255,255,.08);text-align:left}
-    .specs th{color:#9ca3af;width:38%}
-    .features li{display:flex;gap:10px;align-items:flex-start;margin:10px 0}
-    .tag{font-size:12px;border:1px solid rgba(255,255,255,.12);padding:4px 8px;border-radius:999px;color:#cbd5e1}
-    .stickyBar{position:sticky;bottom:16px;display:flex;gap:12px;justify-content:flex-end;margin-top:14px}
-    .accent{color:#a5f3fc}
-    .rating{display:flex;align-items:center;gap:6px}
-    .stars{letter-spacing:2px}
-    .faq details{background:#0d1424;border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:14px 16px}
-    .faq summary{cursor:pointer;font-weight:700}
-    .review{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:flex-start}
-    .avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#60a5fa,#22d3ee)}
-    footer{color:#93a2b1;font-size:13px;border-top:1px solid rgba(255,255,255,.06);margin-top:32px}
-    .btnRow{display:flex;gap:10px;flex-wrap:wrap}
-    .btnSmall{padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:transparent;color:var(--text)}
-
-    @media (max-width: 900px){
-      .hero{grid-template-columns:1fr}
-    }
-  </style>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org/",
-    "@type": "Product",
-    "name": "ชั้นวางของพลาสติก 4 ชั้น อเนกประสงค์",
-    "description": "ชั้นวางของพลาสติก 4 ชั้น ทรงเหลี่ยม สีดำ แข็งแรง ประกอบง่าย ระบายน้ำดี เหมาะใช้ในครัว ห้องน้ำ และมุมซักล้าง",
-    "image": [
-      "https://placehold.co/1200x800/png",
-      "https://placehold.co/800x800/png",
-      "https://placehold.co/800x800/png?text=Shelf+Side"
-    ],
-    "brand": {"@type":"Brand","name":"Generic"},
-    "offers": {
-      "@type": "Offer",
-      "url": "https://shopee.co.th/%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A5%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%B4%E0%B8%81-4-%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99-%E0%B8%AD%E0%B9%80%E0%B8%99%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B9%8C-%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A1-%E0%B8%AA%E0%B8%B5%E0%B8%94%E0%B8%B3-%E0%B8%96%E0%B8%AD%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%AD%E0%B8%9A%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2-%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B9%83%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B3-i.1200824394.27008625224",
-      "priceCurrency":"THB",
-      "price":"0.00",
-      "availability":"https://schema.org/InStock"
-    }
-  }
-  </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รับเหมาก่อสร้างครบวงจร | บริษัท คิว.พี.เอส.กรุ๊ป จำกัด (Q.P.S. GROUP)</title>
+    <meta name="description" content="บริการรับเหมาก่อสร้างอาคารพาณิชย์ ที่พักอาศัย และสถานที่ทำการ โดย บริษัท คิว.พี.เอส.กรุ๊ป จำกัด ประเมินราคาฟรี ควบคุมงานโดยวิศวกรมืออาชีพ">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Prompt', sans-serif; scroll-behavior: smooth; }
+        .hero-bg { 
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80'); 
+            background-attachment: fixed;
+            background-position: center;
+        }
+        .sticky-contact { position: fixed; bottom: 20px; right: 20px; z-index: 100; }
+    </style>
 </head>
-<body>
-  <header>
-    <div class="nav container">
-      <div class="brand">
-        <div class="logo">S</div>
-        <div>
-          <div style="font-weight:800">Shop Smart</div>
-          <div class="badge">จัดส่งเร็ว | เก็บปลายทางได้</div>
-        </div>
-      </div>
-      <div class="btnRow">
-        <a class="btnSmall" href="#specs">สเปกสินค้า</a>
-        <a class="btnSmall" href="#reviews">รีวิว</a>
-        <a class="btnSmall" href="#faq">คำถามที่พบบ่อย</a>
-        <a class="cta" target="_blank" rel="noopener" href="https://shopee.co.th/%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A5%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%B4%E0%B8%81-4-%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99-%E0%B8%AD%E0%B9%80%E0%B8%99%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B9%8C-%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A1-%E0%B8%AA%E0%B8%B5%E0%B8%94%E0%B8%B3-%E0%B8%96%E0%B8%AD%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%AD%E0%B8%9A%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2-%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B9%83%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B3-i.1200824394.27008625224">สั่งซื้อที่ Shopee</a>
-      </div>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="sticky-contact flex flex-col space-y-2 md:hidden">
+        <a href="tel:022445326" class="bg-green-600 text-white p-3 rounded-full shadow-lg flex items-center justify-center">
+            <span class="text-xs">โทรเลย</span>
+        </a>
+        <a href="https://line.me/ti/p/@ffinsa_" class="bg-green-500 text-white p-3 rounded-full shadow-lg flex items-center justify-center">
+            <span class="text-xs">Line</span>
+        </a>
     </div>
-  </header>
 
-  <main class="container">
-    <section class="hero">
-      <div class="card p16">
-        <div class="gallery">
-          <div class="main"><img id="img-main" src="https://placehold.co/1200x800/png?text=%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AA%E0%B8%B4%E0%B8%99%E0%B8%84%E0%B9%89%E0%B8%B2+1200x800" alt="ชั้นวางของพลาสติก 4 ชั้น" loading="eager"></div>
-          <div class="thumb"><img class="thumb-img" src="https://placehold.co/800x800/png?text=%E0%B8%A1%E0%B8%B8%E0%B8%A1+1" alt="ภาพมุมที่ 1" loading="lazy"></div>
-          <div class="thumb"><img class="thumb-img" src="https://placehold.co/800x800/png?text=%E0%B8%A1%E0%B8%B8%E0%B8%A1+2" alt="ภาพมุมที่ 2" loading="lazy"></div>
-          <div class="thumb"><img class="thumb-img" src="https://placehold.co/800x800/png?text=%E0%B8%A1%E0%B8%B8%E0%B8%A1+3" alt="ภาพมุมที่ 3" loading="lazy"></div>
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-xl md:text-2xl font-bold text-blue-900 leading-none">คิว.พี.เอส.กรุ๊ป</span>
+                <span class="text-[10px] text-gray-500 uppercase tracking-widest">Q.P.S. GROUP CO., LTD.</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-6 text-gray-600 font-medium">
+                <a href="#about" class="hover:text-blue-700">ทำไมต้องเรา?</a>
+                <a href="#process" class="hover:text-blue-700">ขั้นตอนการดำเนินงาน</a>
+                <a href="#portfolio" class="hover:text-blue-700">ผลงาน</a>
+                <a href="#pricing" class="bg-blue-900 text-white px-5 py-2 rounded-lg hover:bg-blue-800 transition shadow-md">ประเมินราคาฟรี</a>
+            </div>
         </div>
-      </div>
-      <div class="card p24">
-        <h1 class="title">ชั้นวางของพลาสติก 4 ชั้น อเนกประสงค์ <span class="accent">ทรงเหลี่ยม สีดำ</span></h1>
-        <p class="subtitle">ประกอบง่าย ไม่ต้องใช้เครื่องมือ กันชื้น ระบายน้ำดี เหมาะสำหรับห้องครัว ห้องน้ำ มุมซักล้าง และหอพัก</p>
-        <div class="priceWrap">
-          <div class="price" id="price">฿<span>0</span></div>
-          <div class="strike" id="compare-price">฿0</div>
-          <div class="rating" aria-label="เรตติ้งสินค้า 4.8 จาก 5">
-            <div class="stars">★★★★★</div>
-            <small class="muted">4.8/5 (ตัวอย่าง)</small>
-          </div>
+    </nav>
+
+    <header class="hero-bg h-[600px] flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">สร้างอาคารและที่พักอาศัย <br><span class="text-yellow-400">มาตรฐานระดับมืออาชีพ</span></h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-200 font-light">รับเหมาก่อสร้างอาคารพาณิชย์ และสถานที่ทำการครบวงจร มั่นคง แข็งแรง งานเสร็จตามกำหนด งบไม่บานปลาย</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#pricing" class="bg-yellow-500 text-blue-900 font-bold py-4 px-10 rounded-full text-lg hover:bg-yellow-400 transform hover:scale-105 transition shadow-xl">ขอใบเสนอราคาฟรี</a>
+                <a href="tel:022445326" class="bg-white/20 backdrop-blur-md border border-white text-white font-bold py-4 px-10 rounded-full text-lg hover:bg-white hover:text-blue-900 transition">ปรึกษาผู้เชี่ยวชาญ</a>
+            </div>
         </div>
-        <div class="promo">
-          <span class="chip">แข็งแรง • รับน้ำหนักได้ดี</span>
-          <span class="chip">กันชื้น/ระบายน้ำ</span>
-          <span class="chip">ประกอบง่าย ไม่ง้อเครื่องมือ</span>
-          <span class="chip">เหมาะกับหลายพื้นที่</span>
+    </header>
+
+    <section class="bg-white py-8 border-b">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-70 grayscale hover:grayscale-0 transition">
+                <div class="flex items-center space-x-2">
+                    <span class="text-2xl font-bold">ประสบการณ์สูง</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <span class="text-2xl font-bold">มาตรฐานวิศวกรรม</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <span class="text-2xl font-bold">วัสดุคุณภาพสูง</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <span class="text-2xl font-bold">จดทะเบียนถูกต้อง</span>
+                </div>
+            </div>
         </div>
-        <div class="stickyBar">
-          <a class="cta" target="_blank" rel="noopener" href="https://shopee.co.th/%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A5%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%B4%E0%B8%81-4-%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99-%E0%B8%AD%E0%B9%80%E0%B8%99%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B9%8C-%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A1-%E0%B8%AA%E0%B8%B5%E0%B8%94%E0%B8%B3-%E0%B8%96%E0%B8%AD%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%AD%E0%B8%9A%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2-%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B9%83%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B3-i.1200824394.27008625224">ดูสินค้าบน Shopee</a>
-          <a class="cta secondary" href="#contact">สอบถามแชท</a>
-        </div>
-      </div>
     </section>
 
-    <section class="grid grid-2">
-      <div class="card p24 features">
-        <h2>จุดเด่นสินค้า</h2>
-        <ul>
-          <li>✔️ <b>ใช้ได้อเนกประสงค์</b> วางของใช้ในครัว ห้องน้ำ หรือมุมซักล้าง</li>
-          <li>✔️ <b>ประกอบง่าย</b> เสียบคอลัมน์เข้ากับแผ่นชั้น ไม่ต้องใช้เครื่องมือ</li>
-          <li>✔️ <b>พลาสติกคุณภาพ</b> น้ำหนักเบา แต่แข็งแรง ทำความสะอาดง่าย</li>
-          <li>✔️ <b>ระบายน้ำได้ดี</b> แผ่นชั้นมีช่อง ไม่อับชื้น</li>
-          <li>✔️ <b>ทรงเหลี่ยม สีดำ</b> เรียบเท่ เข้ากับทุกสไตล์ห้อง</li>
-        </ul>
-        <div style="margin-top:12px" class="tag">* ข้อมูลด้านบนเป็นคำอธิบายทั่วไป สามารถแก้ไขให้ตรงกับลิงก์ร้านได้</div>
-      </div>
-      <div id="specs" class="card p24 specs">
-        <h2>สเปกโดยสรุป</h2>
-        <table>
-          <tr><th>วัสดุ</th><td>พลาสติก (PP)</td></tr>
-          <tr><th>จำนวนชั้น</th><td>4 ชั้น</td></tr>
-          <tr><th>สี</th><td>ดำ</td></tr>
-          <tr><th>การใช้งาน</th><td>ตั้งพื้น ภายในอาคาร</td></tr>
-          <tr><th>การรับน้ำหนัก</th><td>ต่อชั้น ~5–10 กก. (ปรับตามร้านจริง)</td></tr>
-          <tr><th>ขนาดโดยประมาณ</th><td>กว้าง 35–45 ซม. × ลึก 25–35 ซม. × สูง 80–100 ซม.</td></tr>
-        </table>
-        <div class="btnRow" style="margin-top:14px">
-          <button class="btnSmall" onclick="fillRealData()">ใส่ราคา/รูปจริง (แก้ไขสด)</button>
-          <a class="btnSmall" target="_blank" rel="noopener" href="https://shopee.co.th/%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A5%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%B4%E0%B8%81-4-%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99-%E0%B8%AD%E0%B9%80%E0%B8%99%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B9%8C-%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B9%88%E0%B8%A2%E0%B8%A1-%E0%B8%AA%E0%B8%B5%E0%B8%94%E0%B8%B3-%E0%B8%96%E0%B8%AD%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%AD%E0%B8%9A%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2-%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B9%83%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B3-i.1200824394.27008625224">ดูหน้าร้าน</a>
+    <section id="about" class="container mx-auto py-20 px-4">
+        <div class="flex flex-wrap items-center">
+            <div class="w-full md:w-1/2 mb-10 md:mb-0">
+                <div class="relative">
+                    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgQjqvZ8Ks5Cezj6rJk8AtiqdPGwRdGnU6shFWOF4UiwsuYw-KnZzKC2fmIPssqRu0aSayFjBzSO0TqmPo-L_CYMdYeATgqeRdxT7O7hcyDxIkwtxhU_7nGU3ogIx9jDIsbUpgmBfz42TcQ0Pu9rDDbgCYk5K4Lt9_q5jRMCVVIrSpBNZztT65EvOsQce8=s16000" alt="About คิว.พี.เอส.กรุ๊ป" class="rounded-2xl shadow-2xl relative z-10">
+                    <div class="absolute -bottom-5 -right-5 bg-blue-900 text-white p-8 rounded-2xl hidden md:block z-20">
+                        <p class="text-xl font-bold">Professional</p>
+                        <p class="text-sm">Construction Service</p>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 md:pl-16">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">บริษัทรับเหมาก่อสร้างที่คุณวางใจ</h2>
+                <p class="text-gray-600 mb-8 leading-relaxed text-lg">เราคือ <strong>บริษัท คิว.พี.เอส.กรุ๊ป จำกัด (Q.P.S. GROUP)</strong> ผู้เชี่ยวชาญด้านการประกอบกิจการรับเหมาก่อสร้างอาคารพาณิชย์ ที่พักอาศัย และสถานที่ทำการทุกรูปแบบ เรามุ่งเน้นการส่งมอบคุณภาพงานตามหลักวิศวกรรมที่ถูกต้องแม่นยำ พร้อมทีมงานมืออาชีพที่ดูแลทุกขั้นตอน</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                    <div class="flex items-start space-x-3">
+                        <span class="text-green-500 font-bold">✓</span>
+                        <p class="text-gray-700">ก่อสร้างอาคารพาณิชย์</p>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <span class="text-green-500 font-bold">✓</span>
+                        <p class="text-gray-700">ที่พักอาศัยและโครงการบ้าน</p>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <span class="text-green-500 font-bold">✓</span>
+                        <p class="text-gray-700">สถานที่ทำการและออฟฟิศ</p>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <span class="text-green-500 font-bold">✓</span>
+                        <p class="text-gray-700">ควบคุมงานโดยวิศวกร</p>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
     </section>
 
-    <section id="reviews" class="grid grid-3" style="margin-top:20px">
-      <div class="card p24 review">
-        <div class="avatar"></div>
-        <div>
-          <strong>ลูกค้า A</strong>
-          <p class="subtitle">ประกอบง่าย ของถึงไว คุณภาพตามราคา</p>
+    <section id="process" class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-12">ขั้นตอนการทำงานกับเรา</h2>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-blue-700 rounded-full flex items-center justify-center mx-auto text-2xl font-bold">1</div>
+                    <h4 class="font-bold">ปรึกษาและสำรวจ</h4>
+                    <p class="text-blue-200 text-sm">รับฟังความต้องการและสำรวจหน้างานจริง</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-blue-700 rounded-full flex items-center justify-center mx-auto text-2xl font-bold">2</div>
+                    <h4 class="font-bold">ออกแบบและ BOQ</h4>
+                    <p class="text-blue-200 text-sm">จัดทำแบบและประเมินราคาส่งใบเสนอราคา</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-blue-700 rounded-full flex items-center justify-center mx-auto text-2xl font-bold">3</div>
+                    <h4 class="font-bold">ทำสัญญาจ้าง</h4>
+                    <p class="text-blue-200 text-sm">จัดทำสัญญาจ้างงาน แบ่งงวดงานชัดเจน</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-blue-700 rounded-full flex items-center justify-center mx-auto text-2xl font-bold">4</div>
+                    <h4 class="font-bold">ดำเนินการก่อสร้าง</h4>
+                    <p class="text-blue-200 text-sm">ก่อสร้างตามมาตรฐาน พร้อมรายงานความคืบหน้า</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-blue-700 rounded-full flex items-center justify-center mx-auto text-2xl font-bold">5</div>
+                    <h4 class="font-bold">ส่งมอบงาน</h4>
+                    <p class="text-blue-200 text-sm">ตรวจสอบคุณภาพขั้นสุดท้ายก่อนส่งมอบงาน</p>
+                </div>
+            </div>
         </div>
-      </div>
-      <div class="card p24 review">
-        <div class="avatar"></div>
-        <div>
-          <strong>ลูกค้า B</strong>
-          <p class="subtitle">ใช้วางของในห้องน้ำ ไม่อับชื้น ทำความสะอาดง่าย</p>
-        </div>
-      </div>
-      <div class="card p24 review">
-        <div class="avatar"></div>
-        <div>
-          <strong>ลูกค้า C</strong>
-          <p class="subtitle">คุ้มค่า สมเหตุสมผลกับราคา แนะนำเลย</p>
-        </div>
-      </div>
     </section>
 
-    <section id="faq" class="grid" style="margin-top:20px">
-      <div class="card p24 faq">
-        <h2>คำถามที่พบบ่อย</h2>
-        <details open>
-          <summary>รับน้ำหนักได้เท่าไหร่?</summary>
-          <p class="subtitle">แนะนำ ~5–10 กก. ต่อชั้น (ขึ้นกับสินค้าแต่ละล็อต) หากวางของหนักมาก ให้เลือกวางชิดคานและกระจายน้ำหนัก</p>
-        </details>
-        <details>
-          <summary>ประกอบยากไหม?</summary>
-          <p class="subtitle">ไม่ยาก ประกอบด้วยการเสียบคอลัมน์เข้ากับแผ่นชั้นทีละชั้น ใช้มือเปล่าได้</p>
-        </details>
-        <details>
-          <summary>กันน้ำได้ไหม?</summary>
-          <p class="subtitle">ตัวแผ่นชั้นเป็นพลาสติก ไม่ดูดซึมน้ำ และมีช่องระบายน้ำ เหมาะสำหรับพื้นที่ชื้น</p>
-        </details>
-      </div>
-      <div id="contact" class="card p24">
-        <h2>แชทสอบถาม / ขอราคาส่ง</h2>
-        <p class="subtitle">ทักหาเราเพื่อเช็คสต็อก ออกใบเสร็จ หรือขอรูปเพิ่มเติม</p>
-        <form onsubmit="event.preventDefault(); alert('ขอบคุณที่ติดต่อเรา!');">
-          <label>ชื่อ-นามสกุล<br>
-            <input required placeholder="เช่น กานต์ สวัสดี" style="width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:#0b1220;color:var(--text)">
-          </label>
-          <div style="height:10px"></div>
-          <label>ช่องทางติดต่อ (LINE/โทรศัพท์/อีเมล)<br>
-            <input required placeholder="เช่น @yourline หรือ 08x-xxx-xxxx" style="width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:#0b1220;color:var(--text)">
-          </label>
-          <div style="height:10px"></div>
-          <label>ข้อความ<br>
-            <textarea rows="4" placeholder="ต้องการกี่ชิ้น สีอะไร ส่งที่ไหน" style="width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:#0b1220;color:var(--text)"></textarea>
-          </label>
-          <div style="height:14px"></div>
-          <button class="cta" type="submit">ส่งข้อความ</button>
-        </form>
-      </div>
+    <section class="py-16 bg-white border-b border-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-10">
+                <h3 class="text-gray-500 uppercase tracking-widest text-sm font-semibold mb-2">Partners & Quality Standards</h3>
+                <p class="text-2xl font-bold text-blue-900">ไว้วางใจเลือกใช้วัสดุมาตรฐานสากลและพันธมิตรชั้นนำ</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center justify-items-center opacity-70 grayscale hover:grayscale-0 transition duration-500">
+                <div class="flex flex-col items-center group">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-PT4pFOBX6n7SyS7FwpquCnirvrTeCXhkWVTLIV28RxKEmn-6Qb7GOeyzxr1QhJPzqQqvm2CZduKY9Mx5Z6HbVIPVJhuiDhAZLofLicAGnlHP-U9mkJcUZo1ZbspyfgmEwU5stFvqvSKjOZo_YFiHRDe9bUdAyl7UFsozeTN6OgLdrpu6vUSVZGRYfXE/s16000/scg-logo-n.jpg" alt="SCG" class="h-12 object-contain mb-2 transform group-hover:scale-110 transition">
+                    <span class="text-[10px] font-bold text-gray-400">วัสดุก่อสร้างระดับพรีเมียม</span>
+                </div>
+                
+                <div class="flex flex-col items-center group">
+                    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEiawt_wBofhzWWbdaVQVGJFlBeZM4UQQ6Xg95a1jiIqo-PdvSgC6FLfWWLqtKPXaPKVBNMj1EbAWzg3LycRFISkg8nZB4kk1lN9sKnW4CNVLBt6zSgNQQr--x53OcMQpN1jq1TUefWuaSogWIJp97iUr_KwjokutQT0Qw5JzTTuMHW2IwGWCt65KfgQYtY=s16000" alt="TOA" class="h-12 object-contain mb-2 transform group-hover:scale-110 transition">
+                    <span class="text-[10px] font-bold text-gray-400">มาตรฐานสีอันดับ 1</span>
+                </div>
+
+                <div class="flex flex-col items-center group">
+                    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEhOTTW7oVbjrFqcty5lGl7OOrR8qXyygtjiaAbbU2KlrUx24IaJHOIcJBBgrfR6L3n4Ek0yznDzXno1i9b7Q9UrfuigDziRVhUqcdXtk5d5KdKdQfYNUekTVOBmB1uz9BYKKYsantTj6rVmhVKJBfq5yf_NObjH568gHuPRuIRRY48tAzwn6IabTb7SWJM=s16000" alt="CPAC" class="h-10 object-contain mb-2 transform group-hover:scale-110 transition">
+                    <span class="text-[10px] font-bold text-gray-400">คอนกรีตผสมเสร็จมาตรฐาน</span>
+                </div>
+
+                <div class="flex flex-col items-center group">
+                    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgU1n4bRBg26I7TJfQKbEhrMgMY12UYQbRJv4asiA3sUoHxTcqA5g7gEiGt9dh18_Fg5YIncE5kbP9MB43rnbxK1X71j67cOIIdyarfxWUTcNXNhVJ2XHNt8n2DlnoQS3Ju37L5xxibLFzube8s69LSfeLDLGI6E6CCNLw_yVQ1U_hKz9Mzh2xvSWRO3Ig=s16000" alt="COTTO" class="h-8 object-contain mb-2 transform group-hover:scale-110 transition">
+                    <span class="text-[10px] font-bold text-gray-400">กระเบื้องและสุขภัณฑ์</span>
+                </div>
+
+                <div class="flex flex-col items-center group text-center">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-2 group-hover:bg-blue-900 group-hover:text-white transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <span class="text-[10px] font-bold text-gray-400 leading-tight">ควบคุมโดย<br>วิศวกรวิชาชีพ</span>
+                </div>
+
+                <div class="flex flex-col items-center group text-center">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-2 group-hover:bg-blue-900 group-hover:text-white transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                        </svg>
+                    </div>
+                    <span class="text-[10px] font-bold text-gray-400 leading-tight">ออกแบบตามหลัก<br>สถาปัตยกรรม</span>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <footer class="container p24">
-      <div>© <span id="year"></span> Shop Smart — หน้านี้ทำเพื่อโปรโมตสินค้าและลิงก์ไปยัง Shopee</div>
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-blue-900 mb-4">บริการของเรา</h2>
+                <p class="text-gray-600">รับเหมาก่อสร้างคุณภาพสูง ตอบโจทย์ธุรกิจและที่อยู่อาศัย</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="group bg-white rounded-3xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-2xl transition duration-300">
+                    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEg0nAb2vthtNuTPxt6ePLB1RAOyXmOQ_lekJTyDr4HaCINIssKK19vKdJ6Z5-lVvmzx-YIWh1EwPbcQjX4exJYVFU9yGH81mq29ImiW7AT65e2Ft6OZiu0EUKi0Cf3UBn-JsTYPPWLLqXP84GFos8l4LgZ1TPQF4m5r6iz9w-F8CGWIpbMVuVKbKNMAwUE=s16000" alt="Residential" class="w-full h-72 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">ที่พักอาศัย (Residential)</h3>
+                        <p class="text-gray-600 text-sm mb-6">รับสร้างบ้านพักอาศัย ทาวน์โฮม และโครงการบ้านจัดสรร ด้วยวัสดุเกรดพรีเมียม</p>
+                        <a href="#pricing" class="inline-block text-blue-900 font-bold hover:underline">ขอรายละเอียดเพิ่มเติม →</a>
+                    </div>
+                </div>
+
+                <div class="group bg-white rounded-3xl shadow-lg overflow-hidden border-2 border-yellow-500 scale-105 relative z-10 shadow-2xl transition duration-300">
+                    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEjNJljXGQpm76wa-4PiZNj7rTJGQlQLP9heJ2sMrzIKSnll2ZvKODZNVffT9cz9_UEi6uXlrTSpmOGPxpiTjeW8HeRtllTN7twJszmoT9rQcUAehxSd20D6M4M83vXRiwt2Lrv9Dhqr0ofI5nsw2NoNGuWbWiPvUpX0YgOLNFr2wW5VHcjvY77b0RnVgCo=s16000" alt="Commercial" class="w-full h-72 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4 uppercase">อาคารพาณิชย์ (Commercial)</h3>
+                        <p class="text-gray-600 text-sm mb-6">ก่อสร้างตึกแถว อาคารสำนักงาน ร้านค้า และห้างสรรพสินค้า ตามงบประมาณที่กำหนด</p>
+                        <a href="#pricing" class="inline-block bg-yellow-500 text-blue-900 px-6 py-3 rounded-xl text-sm font-bold hover:bg-yellow-400">สนใจประเมินราคา</a>
+                    </div>
+                </div>
+
+                <div class="group bg-white rounded-3xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-2xl transition duration-300">
+                    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEjiuYyDOUA1yUrTZqnHK5VF4j291XODrsa-XJa-k-lQsK4WKLcb7WN8YD-AVkKv4HjXrPydBtiHfBw5VjgP3SpJW8cIkUFo_K0UE6YlJMThf3vS__qFNMSRe6QYnaiS70AXYc9Ok6h75QWbN5z54K8JJWsLAOFJRdaPKmflJFXAUGB0M6JYOAc-ZO2RomA=s16000" alt="Office" class="w-full h-72 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">สถานที่ทำการ (Office)</h3>
+                        <p class="text-gray-600 text-sm mb-6">รับออกแบบและก่อสร้างสำนักงาน สถานที่ราชการ และจุดบริการลูกค้าครบวงจร</p>
+                        <a href="#pricing" class="inline-block text-blue-900 font-bold hover:underline">ขอรายละเอียดเพิ่มเติม →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-20 bg-blue-50">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="bg-white rounded-[2rem] shadow-2xl overflow-hidden flex flex-wrap">
+                <div class="w-full md:w-1/2 bg-blue-900 p-12 text-white flex flex-col justify-center">
+                    <h2 class="text-3xl font-bold mb-6">ปรึกษาโครงการวันนี้ <br>รับบริการฟรี!</h2>
+                    <p class="text-blue-100 mb-8 font-light">กรอกข้อมูลเบื้องต้นเพื่อให้ทีมงานวิศวกรของเราติดต่อกลับเพื่อประเมินราคาและให้คำปรึกษาเบื้องต้น</p>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-center space-x-3"><span>📍</span> <span>สำรวจหน้างานในเขต กทม. ฟรี</span></li>
+                        <li class="flex items-center space-x-3"><span>📋</span> <span>ประเมินราคารวดเร็วและแม่นยำ</span></li>
+                        <li class="flex items-center space-x-3"><span>🤝</span> <span>ดูแลงานโดยทีมงานมืออาชีพ</span></li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-1/2 p-12">
+                    <form action="#" method="POST" class="space-y-5">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">ชื่อ-นามสกุล / ชื่อบริษัท</label>
+                            <input type="text" placeholder="ระบุชื่อของคุณหรือบริษัท" class="w-full p-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">เบอร์โทรศัพท์ติดต่อ</label>
+                            <input type="tel" required placeholder="08x-xxx-xxxx" class="w-full p-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">ประเภทงานก่อสร้าง</label>
+                            <select class="w-full p-4 border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition">
+                                <option>อาคารพาณิชย์</option>
+                                <option>ที่พักอาศัย / บ้าน</option>
+                                <option>สถานที่ทำการ / ออฟฟิศ</option>
+                                <option>อื่นๆ</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full bg-yellow-500 text-blue-900 font-bold py-4 rounded-xl hover:bg-yellow-400 transform hover:translate-y-[-2px] transition shadow-lg text-lg">ขอใบเสนอราคา</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white pt-16 pb-8 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-sm border-b border-gray-800 pb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <h4 class="text-xl font-bold mb-6 text-yellow-500">บริษัท คิว.พี.เอส.กรุ๊ป จำกัด (Q.P.S. GROUP CO., LTD.)</h4>
+                    <p class="text-gray-400 mb-4 leading-relaxed">ประกอบกิจการรับเหมาก่อสร้างอาคารพาณิชย์ ที่พักอาศัย และสถานที่ทำการ มุ่งเน้นคุณภาพงานก่อสร้างตามมาตรฐานวิศวกรรมสากล</p>
+                    <p class="text-gray-400 italic">เลขทะเบียนนิติบุคคล: 0105554062031</p>
+                    <p class="text-gray-400 mt-2">อีเมล: sitthicharoennafas@qpsgcpltd.com</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6">สำนักงานใหญ่</h4>
+                    <p class="text-gray-400">50/41 หมู่ที่ 3 แขวงคลองสิบสอง<br>เขตหนองจอก กรุงเทพมหานคร 10530</p>
+                    <p class="mt-4 text-yellow-500 font-bold text-lg">โทร: 02-244-5326</p>
+                    <p class="text-green-500 font-bold">Line ID: @ffinsa_</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6">ข้อมูลเพิ่มเติม</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="https://qpsgroupcoltd.com/privacy-policy" class="hover:text-white transition">นโยบายความเป็นส่วนตัว</a></li>
+                        <li><a href="https://qpsgroupcoltd.com/terms" class="hover:text-white transition">ข้อกำหนดและเงื่อนไข</a></li>
+                        <li><a href="https://qpsgroupcoltd.com/about" class="hover:text-white transition">เกี่ยวกับเรา</a></li>
+                        <li><a href="https://qpsgroupcoltd.com/services" class="hover:text-white transition">บริการของเรา</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-8 text-gray-500 text-xs">
+                © 2025 บริษัท คิว.พี.เอส.กรุ๊ป จำกัด. All Rights Reserved.
+            </div>
+        </div>
     </footer>
-  </main>
 
-  <script>
-    // เปลี่ยนภาพหลักจาก thumbnail
-    document.querySelectorAll('.thumb-img').forEach(img => {
-      img.addEventListener('click', () => {
-        document.getElementById('img-main').src = img.src;
-      });
-    });
-
-    // Helper สำหรับแก้ไขข้อมูลสด (ใส่ราคา/รูปจริงได้ทันทีโดยไม่แตะโค้ด)
-    function fillRealData(){
-      const p = prompt('กรอกราคา (เฉพาะตัวเลข) เช่น 199');
-      if(p){
-        document.querySelector('#price span').textContent = p;
-        document.getElementById('compare-price').textContent = '฿' + Math.round(Number(p) * 1.4);
-      }
-      const url1 = prompt('วางลิงก์รูปหลัก (ใส่ได้หรือกด Cancel เพื่อข้าม)');
-      if(url1){ document.getElementById('img-main').src = url1; }
-      const t1 = prompt('ลิงก์รูปย่อ #1 (ถ้ามี)'); if(t1) document.querySelectorAll('.thumb-img')[0].src = t1;
-      const t2 = prompt('ลิงก์รูปย่อ #2 (ถ้ามี)'); if(t2) document.querySelectorAll('.thumb-img')[1].src = t2;
-      const t3 = prompt('ลิงก์รูปย่อ #3 (ถ้ามี)'); if(t3) document.querySelectorAll('.thumb-img')[2].src = t3;
-    }
-
-    // ปีปัจจุบัน
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
